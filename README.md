@@ -12,9 +12,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-# NEETSama
-
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NEETSama114&hide=css,html&layout=compact&langs_count=8">
 </p>
