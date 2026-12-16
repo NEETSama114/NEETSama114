@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# NEETSama
+
+<img align="left" src="https://github-readme-stats.vercel.app/api?username=NEETSama114&count_private=true&show_icons=true&locale=cn&include_all_commits=true&v=1">
+
+<img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NEETSama114&hide=css,html&layout=compact&langs_count=8">
